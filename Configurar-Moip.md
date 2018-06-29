@@ -24,6 +24,7 @@ $app = $moip->createApp($appData);
 
 #### Gerar oAuth do seller (vendedor)
 
+``` php
 require_once '../vendor/autoload.php';
 
 use Payment\Moip;
@@ -36,3 +37,4 @@ $data = [
 ];
 
 $auth = $moip->getAuthUrl($data);
+```
