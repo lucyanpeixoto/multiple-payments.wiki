@@ -11,5 +11,13 @@ $config = [
 ];
 
 $moip = new Moip($config);
-echo $skeleton->echoPhrase('Hello, League!');
+
+$appData = [ 
+    "name"=> "App name",
+    "description"=> "App description",
+    "site"=> "http://example.com",
+    "redirectUri"=> "http://example.com"  
+];
+
+$app = $moip->createApp($dataApp);
 ```
