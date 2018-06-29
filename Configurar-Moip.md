@@ -22,7 +22,7 @@ $appData = [
 $app = $moip->createApp($appData);
 ```
 
-#### Gerar oAuth do seller (vendedor)
+#### Gerarando url para pegar o code de autorização do seller (vendedor)
 
 ``` php
 require_once '../vendor/autoload.php';
@@ -37,4 +37,23 @@ $data = [
 ];
 
 $auth = $moip->getAuthUrl($data);
+```
+
+``` php
+#### Pegando o code para a autorização
+
+require_once '../vendor/autoload.php';
+
+use Payment\Moip;
+
+$moip = new Moip();
+
+$dataOAuth = [
+    "appId" => {APP_ID},
+    "redirectUri" => "http://example.com/redirect/",
+    "code" => "{CODE}",
+    'secret' => {APP_SECRET},
+];
+
+$oauth = $moip->getOAuth($dataOAuth);
 ```
