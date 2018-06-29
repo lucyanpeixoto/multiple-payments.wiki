@@ -16,8 +16,23 @@ $appData = [
     "name"=> "App name",
     "description"=> "App description",
     "site"=> "http://example.com",
-    "redirectUri"=> "http://example.com"  
+    "redirectUri"=> "http://example.com/redirect/"  
 ];
 
 $app = $moip->createApp($appData);
 ```
+
+#### Gerar oAuth do seller (vendedor)
+
+require_once '../vendor/autoload.php';
+
+use Payment\Moip;
+
+$moip = new Moip();
+
+$data = [
+    "appId" => {APP_ID},
+    "redirectUri" => "http://example.com/redirect/"
+];
+
+$auth = $moip->getAuthUrl($data);
