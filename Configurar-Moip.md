@@ -1,4 +1,4 @@
-## Configurar Moip
+## Criar aplicativo do Moip
 
 ``` php
 require_once "../path/to/vendor/autoload.php";
@@ -6,8 +6,8 @@ require_once "../path/to/vendor/autoload.php";
 use Payment\Moip;
 
 $config = [
-    'token' => {MOIP_TOKEN},
-    'key' => {MOIP_KEY}
+    "token" => {MOIP_TOKEN},
+    "key" => {MOIP_KEY}
 ];
 
 $moip = new Moip($config);
@@ -19,5 +19,5 @@ $appData = [
     "redirectUri"=> "http://example.com"  
 ];
 
-$app = $moip->createApp($dataApp);
+$app = $moip->createApp($appData);
 ```
